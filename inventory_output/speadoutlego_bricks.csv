@@ -1,0 +1,45 @@
+Brick,Colour,Share (%),Check?,Mean RGB,Mean-colour name,Pixels sampled
+1,Brown,82.3,,"(65, 33, 26)",Brown,100253
+2,Brown,79.2,,"(66, 31, 24)",Brown,142923
+3,Brown,83.8,,"(66, 30, 23)",Brown,113243
+4,Green,95.9,,"(1, 89, 27)",Green,46126
+5,Red,100.0,,"(133, 3, 3)",Red,161914
+6,Brown,66.5,,"(54, 23, 17)",Brown,19427
+7,Green,95.7,,"(2, 87, 26)",Green,71259
+8,Red,100.0,,"(127, 4, 4)",Red,122761
+9,Brown,82.9,,"(64, 26, 19)",Brown,7248
+10,Brown,94.2,,"(69, 37, 26)",Brown,8709
+11,Brown,99.1,,"(66, 27, 17)",Brown,2108
+12,Brown,98.7,,"(56, 22, 11)",Brown,152
+13,Green,98.8,,"(5, 92, 30)",Green,46527
+14,Blue,98.4,,"(18, 3, 93)",Blue,137731
+15,Yellow,100.0,,"(250, 241, 154)",Yellow,24067
+16,Dark Grey,87.4,,"(66, 74, 76)",Dark Grey,81822
+17,Dark Grey,90.9,,"(66, 73, 75)",Dark Grey,23759
+18,Dark Grey,84.1,,"(69, 77, 80)",Dark Grey,67596
+19,Light Grey,88.8,,"(124, 133, 138)",Light Grey,48226
+20,Light Grey,79.5,,"(128, 135, 140)",Light Grey,255748
+21,Light Grey,84.9,,"(129, 137, 142)",Light Grey,14852
+22,Light Grey,95.2,,"(139, 147, 152)",Light Grey,8815
+23,Light Grey,82.5,,"(130, 138, 141)",Light Grey,15271
+24,Yellow,96.8,,"(236, 178, 65)",Yellow,26673
+25,Light Grey,97.5,,"(137, 145, 150)",Light Grey,158
+26,Light Grey,100.0,,"(135, 143, 148)",Light Grey,47
+27,Light Grey,100.0,,"(141, 150, 155)",Light Grey,33
+28,Light Grey,100.0,,"(141, 149, 154)",Light Grey,67
+29,Light Grey,100.0,,"(140, 149, 154)",Light Grey,69
+30,Light Grey,100.0,,"(142, 150, 155)",Light Grey,163
+31,Light Grey,100.0,,"(150, 158, 164)",Light Grey,3602
+32,Light Grey,93.4,,"(141, 149, 154)",Light Grey,4402
+33,Light Grey,82.0,,"(140, 146, 147)",Light Grey,14947
+34,Yellow,92.5,,"(239, 180, 66)",Yellow,56703
+35,Light Grey,100.0,,"(150, 158, 163)",Light Grey,341
+36,Light Grey,72.3,,"(123, 126, 127)",Light Grey,21476
+37,Light Grey,87.0,,"(140, 145, 147)",Light Grey,5440
+38,Yellow,87.0,,"(235, 176, 66)",Yellow,114834
+39,Green,100.0,,"(165, 203, 48)",Green,32801
+40,Blue,87.3,,"(1, 96, 137)",Blue,28780
+41,Orange,94.4,,"(186, 98, 53)",Orange,28936
+42,Pink,92.1,,"(141, 51, 92)",Pink,27612
+43,Yellow,100.0,,"(240, 210, 99)",Yellow,19328
+44,Yellow,99.5,,"(234, 202, 100)",Yellow,28684
